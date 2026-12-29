@@ -1,11 +1,11 @@
 {
   "today": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "status": "EmergencyShutdowns",
     "slots": []
   },
   "tomorrow": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": "EmergencyShutdowns",
     "slots": []
   }
