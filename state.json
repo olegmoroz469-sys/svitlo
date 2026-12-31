@@ -10,7 +10,11 @@
   },
   "tomorrow": {
     "date": "2027-01-01",
-    "status": "WaitingForSchedule",
-    "slots": []
+    "status": "ScheduleApplies",
+    "slots": [
+      "01:30–05:30",
+      "11:00–17:00",
+      "21:00–24:00"
+    ]
   }
 }
